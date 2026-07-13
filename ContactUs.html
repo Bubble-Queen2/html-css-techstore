@@ -1,0 +1,518 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" href="screensdjusting css">
+<head>
+  <style>
+    /* Sidebar base */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: -220px; /* hidden by default */
+      width: 200px;
+      height: 100%;
+      background-color: #3b67eb;
+      padding-top: 60px;
+      transition: left 0.3s ease;
+    }
+
+    /* Sidebar links */
+    .sidebar a {
+      display: block;
+      color: white;
+      padding: 12px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+      /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+
+    /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+
+    /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+ #sidebar-toggle:checked ~ .sidebar {
+      left: 0; /* show sidebar */
+    }
+
+    #sidebar-toggle:checked ~ .toggle-btn {
+      left: 220px; /* move button when sidebar is open */
+    }
+
+    /* Page content */
+    .content {
+      margin: 80px auto;
+      max-width: 800px;
+      text-align: center;
+    }
+  </style>
+ <body style="margin:0; font-family:Arial, sans-serif; background-color:white; color:#333;">
+
+ <!-- Hidden checkbox for toggle -->
+  <input type="checkbox" id="sidebar-toggle">
+
+  <!-- Toggle button -->
+  <label for="sidebar-toggle" class="toggle-btn">☰ Menu</label>
+
+  <!-- Collapsible Sidebar -->
+  <div class="sidebar">
+    <a href="ShoppingCart.html">My Cart</a>
+    <a href="featuredBrands.html">featured brands</a>
+    <a href="ProductCategory.html">Categories</a>
+    <a href="TechStore.html">Home</a>
+    <a href="LearnAbout.html">About us </a>
+    <a href="ContactUs.html">Contact Us</a>
+  </div>
+  </style>
+
+  <meta charset="utf-8" />
+  <title>Contact Us -TechStore</title>
+
+  <style>
+    /* Sidebar base */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: -220px; /* hidden by default */
+      width: 200px;
+      height: 100%;
+      background-color: #3b67eb;
+      padding-top: 60px;
+      transition: left 0.3s ease;
+    }
+
+    /* Sidebar links this specifies how the links light up withen clicked  */
+    .sidebar a {
+      display: block;
+      color: white;
+      padding: 12px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+      /* Toggle button - this section simply adhust the sidebar */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+
+    /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+
+    /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+ #sidebar-toggle:checked ~ .sidebar {
+      left: 0; /* show sidebar */
+    }
+
+    #sidebar-toggle:checked ~ .toggle-btn {
+      left: 220px; /* move button when sidebar is open */
+    }
+
+    /* Page content */
+    .content {
+      margin: 80px auto;
+      max-width: 800px;
+      text-align: center;
+    }
+  </style>
+  <body style="margin:0; font-family:Arial, sans-serif; background-color:white; color:#333;">
+
+ <!-- Hidden checkbox for toggle -->
+  <input type="checkbox" id="sidebar-toggle">
+
+  <!-- Toggle button -->
+  <label for="sidebar-toggle" class="toggle-btn">☰ Menu</label>
+
+  <!-- Collapsible Sidebar -->
+  <div class="sidebar">
+    <a href="ShoppingCart.html">My Cart</a>
+    <a href="featuredBrands.html">featured brands</a>
+    <a href="ProductCategory.html">Categories</a>
+    <a href="descriptionpage.html">product info</a>
+    <a href="LearnAbout.html">About us </a>
+    <a href="ContactUs.html">Contact Us</a>
+  </div>
+  </style>
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Contact My Gadget Store for support, orders, returns, and general enquiries." />
+  <style>
+      /* Page content - this part is ajsusting all the textboxes and message booxes */
+    :root{
+      --bg:#f6f7fb; --card:#fff; --text:#0f172a; --muted:#3b67eb; --border:#e5e7eb;
+      --brand:#0ea5e9; --brand-dark:#0369a1; --ok:#16a34a; --danger:#ef4444;
+      --shadow:0 10px 20px rgba(0,0,0,.04);
+    }
+    *{ box-sizing: border-box; }
+    body{ margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial; background:var(--bg); color:var(--text); line-height:1.45; }
+    header{ position:sticky; top:0; z-index:10; background:#3b67eb; backdrop-filter: blur(6px); border-bottom:1px solid var(--border); }
+    .wrap{ max-width:1100px; margin:0 auto; padding:16px; }
+    .row{ display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .brand{ font-weight:800; }
+    a.button{ text-decoration:none; background:var(--brand); color:#fff; padding:10px 14px; border-radius:10px; font-weight:700; }
+    a.button:hover{ background:var(--brand-dark); }
+
+    main.wrap{ padding-top: 16px; padding-bottom: 40px; }
+    .grid{ display:grid; gap:16px; grid-template-columns: 1.1fr 0.9fr; }
+    @media (max-width: 900px){ .grid{ grid-template-columns: 1fr; } }
+    h1,h2,h3{ margin:0 0 10px; }
+    .card{ background:var(--card); border:1px solid var(--border); border-radius:16px; padding:16px; box-shadow: var(--shadow); }
+    .muted{ color:var(--muted); }
+    .pill{ display:inline-block; background:#111; color:#fff; padding:2px 8px; border-radius:999px; font-size:12px; }
+
+    label.block{ display:block; margin-bottom:10px; }
+    input[type="text"], input[type="email"], input[type="tel"], select, textarea{
+      width:100%; padding:10px; border:1px solid var(--border); border-radius:10px; font: inherit; background:#fff;
+    }
+    textarea{ resize: vertical; }
+    .inline{ display:flex; gap:10px; }
+    .btn{ appearance:none; border:0; border-radius:10px; padding:10px 12px; font-weight:700; cursor:pointer; }
+    .btn-primary{ background:var(--brand); color:#fff; }
+    .btn-primary:hover{ background:var(--brand-dark); }
+    .btn-ghost{ background:transparent; border:1px solid var(--border); }
+
+    .info-list{ display:grid; gap:8px; }
+    .info-line{ display:flex; justify-content:space-between; gap:10px; border-bottom:1px dashed var(--border); padding:6px 0; }
+    .map{ width:100%; aspect-ratio: 16/9; border:1px solid var(--border); border-radius:14px; }
+    .links{ display:flex; gap:10px; flex-wrap:wrap; margin-top:8px; }
+    .links a{ text-decoration:none; background:#fff; border:1px solid var(--border); padding:6px 10px; border-radius:999px; color:var(--text); }
+    details{ border:1px solid var(--border); border-radius:12px; padding:10px 12px; background:#fff; }
+    details+details{ margin-top:10px; }
+    details summary{ cursor:pointer; font-weight:700; }
+    .notice{ background:#f0fdf4; color:#166534; border:1px solid #bbf7d0; padding:10px 12px; border-radius:12px; margin: 10px 0; }
+
+    footer{ border-top:1px solid var(--border); background:#fff; }
+    footer .wrap{ display:flex; align-items:center; justify-content:space-between; padding:14px 16px; }
+  </style>
+</head>
+<body>
+<header>
+  
+  <!---here the aim is to allow for quick naviagation ---> 
+  <div class="wrap">
+    <div class="row">
+      <div class="brand">My Gadget Store <span class="pill">Support</span></div>
+      <!-- Quick navigation -->
+      <div class="links" aria-label="Quick navigation">
+        ./categories.htmlCategories</a>
+        ./products.htmlProducts</a>
+        ./checkout.htmlCheckout</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Contact Us</h1>
+  <p class="muted">Questions about your order, returns, or products? Send us a message and we’ll get back to you within 1–2 business days.</p>
+
+  <div class="grid" style="margin-top:12px">
+    <!-- LEFT: Contact Form -->
+    <section class="card" aria-labelledby="contact-form-title">
+      <h2 id="contact-form-title">Send a message</h2>
+      <!--
+        here the aim of the code is to capeture user data and allow for stirage at a later stage by saing under id
+      -->
+      <form id="contact-form"
+            action="mailto:gracemackinza@gmailcom"
+            method="post"
+            enctype="text/plain">
+        <div class="inline">
+          <label class="block" style="flex:1">First Name
+            <input type="text" name="first_name" placeholder="First name" required autocomplete="given-name" />
+          </label>
+          <label class="block" style="flex:1">Last Name
+            <input type="text" name="last_name" placeholder="Last name" required autocomplete="family-name" />
+          </label>
+        </div>
+
+        <div class="inline">
+          <label class="block" style="flex:1">Email
+            <input type="email" name="email" placeholder="name@example.com" required autocomplete="email" />
+          </label>
+          <label class="block" style="flex:1">Phone (optional)
+            <input type="tel" name="phone" placeholder="+27 82 123 4567" autocomplete="tel" />
+          </label>
+        </div>
+
+        <label class="block">Subject
+          <select name="topic" aria-label="Subject">
+            <option value="general">General enquiry</option>
+            <option value="order">Order support</option>
+            <option value="returns">Returns & refunds</option>
+            <option value="product">Product question</option>
+            <option value="billing">Billing</option>
+          </select>
+        </label>
+
+        <label class="block">Order Number (optional)
+          <input type="text" name="order_number" id="order-number" placeholder="e.g., ORD-20260314-XYZ12" />
+        </label>
+
+        <label class="block">Message
+          <textarea name="message" rows="6" placeholder="How can we help?" required></textarea>
+        </label>
+
+        <div class="inline" style="margin-top:8px">
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <button class="btn btn-ghost" type="reset">Reset</button>
+        </div>
+
+        <p class="muted" style="margin-top:8px">By submitting, you agree to our privacy policy. We’ll only use your details to respond to your enquiry.</p>
+      </form>
+
+      <!-- Shows the customer their last order number if available -->
+      <div id="last-order" class="notice" style="display:none" aria-live="polite">
+        Last order found: <strong id="last-order-number">—</strong>. You can include this in your message for faster support.
+      </div>
+    </section>
+
+    <!-- RIGHT: Store Info -->
+    <aside>
+      <section class="card" aria-labelledby="contact-info-title">
+        <h2 id="contact-info-title">Store details</h2>
+        <div class="info-list" role="list">
+          <div class="info-line" role="listitem"><span class="muted">Email</span><span>support@mygadgetstore.example</span></div>
+          <div class="info-line" role="listitem"><span class="muted">Phone</span><span>+27 (0)21 555 1234</span></div>
+          <div class="info-line" role="listitem"><span class="muted">Address</span><span>123 Tech Lane, Cape Town, 8001</span></div>
+          <div class="info-line" role="listitem"><span class="muted">Hours</span><span>Mon–Fri 09:00–17:00</span></div>
+        </div>
+
+        <div class="links" style="margin-top:10px">
+          #faqFAQ</a>
+          ./order-history.htmlOrder history</a>
+          ./confirmation.htmlLatest confirmation</a>
+        </div>
+      </section>
+
+      <section class="card" style="margin-top:12px" aria-labelledby="map-title">
+        <h2 id="map-title">Map</h2>
+        <!-- Replace src with your Google Maps embed link -->
+        <img class="map"
+             src="https://placehold.co/1200x675?text=Map+placeholder"
+             alt="Map showing My Gadget Store location in Cape Town" />
+        <p class="muted" style="margin-top:6px">
+          Prefer in‑person? Visit us during business hours. Parking available.
+        </p>
+      </section>
+
+      <section class="card" style="margin-top:12px" id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">FAQ</h2>
+        <details>
+          <summary>How can I track my order?</summary>
+          <p>After checkout, you get an order number (e.g., <code>ORD-YYYYMMDD-ABCDE</code>). Share it with us here or check your confirmation page for details.</p>
+        </details>
+        <details>
+          <summary>What’s your return policy?</summary>
+          <p>Returns accepted within 14 days in original condition. For defects, contact us with photos and your order number.</p>
+        </details>
+        <details>
+          <summary>Do you ship nationwide?</summary>
+          <p>Yes. Standard (3–5 days) and Express (1–2 days) options are available at checkout.</p>
+        </details>
+      </section>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap row">
+    <div class="muted">© My Gadget Store — Contact & Support</div>
+    <div class="links">
+      ./categories.htmlCategories</a>
+      ./products.htmlDescriptions</a>
+      ./checkout.htmlCheckout</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Optional enhancement: show last order number if present -->
+<script>
+  (function () {
+    try {
+      const order = JSON.parse(localStorage.getItem("last_order") || "null");
+      if (!order) return;
+      const box = document.getElementById("last-order");
+      const num = document.getElementById("last-order-number");
+      const input = document.getElementById("order-number");
+      if (order.orderNumber) {
+        num.textContent = order.orderNumber;
+        box.style.display = "block";
+        // Pre-fill the order number field
+        if (input && !input.value) input.value = order.orderNumber;
+      }
+    } catch {}
+  })();
+</script>
+
+</body>
+</html>

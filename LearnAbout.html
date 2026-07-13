@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <link rel="stylesheet" href="screensdjusting css">
+<head>
+   <style>
+    /* Sidebar base */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: -220px; /* hidden by default */
+      width: 200px;
+      height: 100%;
+      background-color: #3b67eb;
+      padding-top: 60px;
+      transition: left 0.3s ease;
+    }
+
+    /* Sidebar links */
+    .sidebar a {
+      display: block;
+      color: white;
+      padding: 12px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+      /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+
+    /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+
+    /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+ #sidebar-toggle:checked ~ .sidebar {
+      left: 0; /* show sidebar */
+    }
+
+    #sidebar-toggle:checked ~ .toggle-btn {
+      left: 220px; /* move button when sidebar is open */
+    }
+
+    /* Page content */
+    .content {
+      margin: 80px auto;
+      max-width: 800px;
+      text-align: center;
+    }
+  </style>
+ <body style="margin:0; font-family:Arial, sans-serif; background-color:white; color:#333;">
+
+ <!-- Hidden checkbox for toggle -->
+  <input type="checkbox" id="sidebar-toggle">
+
+  <!-- Toggle button -->
+  <label for="sidebar-toggle" class="toggle-btn">☰ Menu</label>
+
+  <!-- Collapsible Sidebar -->
+  <div class="sidebar">
+    <a href="ShoppingCart.html">My Cart</a>
+    <a href="featuredBrands.html">featured brands</a>
+    <a href="ProductCategory.html">Categories</a>
+    <a href="TechStore.html">Home</a>
+    <a href="LearnAbout.html">About us </a>
+    <a href="ContactUs.html">Contact Us</a>
+  </div>
+  </style>
+
+<meta charset="UTF-8">
+<title>About Us - My Gadget Store</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- body style-->
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f7fb;
+    color: #0f172a;
+  }
+  header {
+    background:#3b67eb;
+    border-bottom: 2px solid #e5e7eb;
+    padding: 15px;
+    text-align: center;
+  }
+  nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+  }
+  .hero {
+    width: 100%;
+    height: 300px;
+    background-image: url('https://placehold.co/1600x400?text=Tech+Store+Banner');
+    background-size: cover;
+    background-position: center;
+  }
+  .container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+  }
+  h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+  h2 {
+    color:#3b67eb;
+    margin-top: 25px;
+  }
+  p {
+    line-height: 1.6;
+  }
+  .audience-box {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px 0;
+  }
+  footer {
+    background:#3b67eb;;
+    text-align: center;
+    padding: 15px;
+    border-top: 2px solid #e5e7eb;
+    margin-top: 30px;
+  }
+</style>
+
+</head>
+<body>
+
+<header>
+  <h2>TechStore</h2>
+  <!-- Navigation to the required pages -->
+  <nav>
+    <a href="TechStore.html">Home</a>
+    <a href="ProductCategory.html">Categories</a>
+    <a href="descriptionpage.html">Product Descriptions</a>
+    <a href="ContactUs.html">Contact Us</a>
+  </nav>
+</header>
+
+    <!-- this part of the code simpy gives info in the form of paragraphs  -->
+<div class="container">
+  <h1>About Us</h1>
+  <p>
+    Welcome to <strong>My Gadget Store</strong> — your trusted destination for cutting‑edge technology,
+    high‑quality gadgets, and the latest innovations in digital life. We are passionate about connecting 
+    people with devices that elevate productivity, creativity, and everyday convenience.
+  </p>
+
+  <h2>Our Mission</h2>
+  <p>
+    Our mission is simple: to provide affordable, reliable, and high‑performing tech solutions for 
+    every type of user. Whether you’re a casual buyer or a professional creator, we aim to make 
+    technology accessible to everyone.
+  </p>
+
+  <h2>Who We Serve</h2>
+  <p>My Gadget Store is built for a wide range of customers, including but not limited to:</p>
+
+  <div class="audience-box">
+    <strong>🎓 Students</strong>
+    <p>Affordable laptops, study tablets, and accessories to support learning and research.</p>
+  </div>
+
+  <div class="audience-box">
+    <strong>🎮 Gamers</strong>
+    <p>High‑performance devices such as gaming‑ready phones, headsets, and lighting equipment.</p>
+  </div>
+
+  <div class="audience-box">
+    <strong>💼 Professionals & Remote Workers</strong>
+    <p>Reliable laptops, noise‑cancelling headphones, office tech, and productivity tools.</p>
+  </div>
+
+  <div class="audience-box">
+    <strong>📸 Content Creators & Tech Enthusiasts</strong>
+    <p>Ring lights, cameras, tripods, audio tools, and creative accessories.</p>
+  </div>
+
+  <h2>What Makes Us Different?</h2>
+  <ul>
+    <li>✔ Carefully selected, high‑quality tech products</li>
+    <li>✔ Competitive pricing for every budget</li>
+    <li>✔ Simple, user‑friendly browsing experience</li>
+    <li>✔ Product reviews and trusted customer feedback</li>
+    <li>✔ Clear product categories to make shopping easier</li>
+  </ul>
+
+  <h2>Our Commitment</h2>
+  <p>
+    We strive to provide excellent customer service, fast responses, and detailed product information 
+    to help you make the best purchasing decisions. Your satisfaction is our priority.
+  </p>
+</div>
+
+<footer>
+  © 2026 My Gadget Store — Bringing Technology to Everyone
+</footer>
+
+</body>
+</html>

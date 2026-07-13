@@ -1,0 +1,345 @@
+/* General Reset - eac page will hav ethe same layout and structureing */
+
+/* in general each coding section deals with an element within the website and how it needs to be adjusted */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: #333;
+}
+
+/* Navigation Menu */
+nav {
+  background-color: #3b67eb;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  padding: 8px 12px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: white;
+  color: #3b67eb;
+  border-radius: 4px;
+  transform: scale(1.1);
+}
+
+/* Collapsible Sidebar (here i specifically edit the collapsible sidebar to change its size according to the cressn */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -220px; /* hidden by default */
+  width: 200px;
+  height: 100%;
+  background-color: #3b67eb;
+  padding-top: 60px;
+  transition: left 0.3s ease;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  padding: 12px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background-color: white;
+  color: #3b67eb;
+  transform: translateX(8px);
+  border-radius: 4px;
+}
+
+/* Toggle Button */
+.toggle-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background-color: #3b67eb;
+  color: white;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: 0.3s;
+  z-index: 1000;
+}
+
+.toggle-btn:hover {
+  background-color: white;
+  color: #3b67eb;
+}
+
+/* Checkbox Hack */
+#sidebar-toggle {
+  display: none;
+}
+
+#sidebar-toggle:checked ~ .sidebar {
+  left: 0; /* show sidebar */
+}
+
+#sidebar-toggle:checked ~ .toggle-btn {
+  left: 220px; /* move button when sidebar is open */
+}
+
+/* Page Content This part focuses on adjusting the sceens conten to fit the device */
+.content {
+  margin: 80px auto;
+  max-width: 800px;
+  text-align: center;
+}
+
+/* Carousel Container */
+.carousel {
+  overflow: hidden;
+  width: 80%;
+  max-width: 900px;
+  margin: 40px auto;
+  border: 3px solid #3b67eb;
+  border-radius: 8px;
+}
+
+.carousel-track {
+  display: flex;
+  width: 700%; /* 7 images */
+  animation: slide 25s infinite linear;
+}
+
+.carousel-track img {
+  width: 14.28%; /* 100 / 7 */
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.carousel-track img:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+  border: 2px solid #3b67eb;
+  border-radius: 6px;
+}
+
+/* Carousel Animation */
+@keyframes slide {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+/* Footer */
+footer {
+  background-color: #3b67eb;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 1024px) {
+  nav a {
+    margin: 0 10px;
+    font-size: 14px;
+  }
+  .carousel {
+    max-width: 700px;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  nav a {
+    margin: 5px;
+    font-size: 13px;
+  }
+  .carousel {
+    max-width: 500px;
+  }
+  .toggle-btn {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  nav a {
+    display: block;
+    margin: 8px 0;
+    font-size: 12px;
+  }
+  .carousel {
+    max-width: 300px;
+  }
+  .sidebar {
+    width: 160px;
+  }
+  #sidebar-toggle:checked ~ .toggle-btn {
+    left: 180px;
+  }
+}
+/* Base video styling */
+video {
+  width: 400px;
+  max-width: 100%;
+  border: 3px solid #3b67eb;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Responsive layout for video container */
+.video-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap; /* allows stacking on smaller screens */
+  margin: 40px auto;
+}
+
+/* Tablet screens */
+@media (max-width: 1024px) {
+  video {
+    width: 320px;
+  }
+}
+
+/* Small tablets and large phones */
+@media (max-width: 768px) {
+  video {
+    width: 280px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+  video {
+    width: 100%; /* full width on small screens */
+  }
+
+}
+/* Base image styling */
+img {
+  max-width: 100%;   /* ensures images never overflow their container */
+  height: auto;      /* keeps aspect ratio */
+  display: block;    /* removes inline spacing issues */
+  margin: 10px auto; /* centers images */
+  border-radius: 6px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Hover effect */
+img:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+  border: 2px solid #3b67eb;
+}
+/*this is for me to adjust all the pictures /
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  img {
+    max-width: 90%; /* slightly smaller on tablets */
+  }
+}
+
+@media (max-width: 768px) {
+  img {
+    max-width: 80%; /* shrink further on small tablets */
+  }
+}
+
+@media (max-width: 480px) {
+  img {
+    max-width: 100%; /* full width on mobile */
+  }
+}
+/* Base font styling */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;   /* default size for desktop */
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Headings */
+h1 {
+  font-size: 36px;
+  color: #3b67eb;
+  font-weight: bold;
+  text-align: center;
+  margin: 20px 0;
+}
+
+h2 {
+  font-size: 28px;
+  color: #3b67eb;
+  margin: 15px 0;
+}
+
+/* Paragraphs * here the aim is to adjust all paragraphs */ 
+p {
+  font-size: 16px;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* Responsive Media Queries here the aim is for each element to change in size according to the required media*/
+
+/* Large tablets and smaller laptops */
+@media (max-width: 1024px) {
+  body {
+    font-size: 15px;
+  }
+  h1 {
+    font-size: 32px;
+  }
+  h2 {
+    font-size: 24px;
+  }
+  p {
+    font-size: 15px;
+  }
+}
+
+/* Small tablets */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+  h1 {
+    font-size: 28px;
+  }
+  h2 {
+    font-size: 22px;
+  }
+  p {
+    font-size: 14px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+  body {
+    font-size: 13px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  h2 {
+    font-size: 20px;
+  }
+  p {
+    font-size: 13px;
+  }
+}

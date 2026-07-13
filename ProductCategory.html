@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="en" itemscope itemtype="https://schema.org/CollectionPage">
+  <link rel="stylesheet" href="screensdjusting css">
+<head>
+  <meta charset="utf-8" />
+  <title>TechStore</title>
+  <style>
+    /* Sidebar base */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: -220px; /* hidden by default */
+      width: 200px;
+      height: 100%;
+      background-color: #3b67eb;
+      padding-top: 60px;
+      transition: left 0.3s ease;
+    }
+
+    /* Sidebar links */
+    .sidebar a {
+      display: block;
+      color: white;
+      padding: 12px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+      /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+
+    /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+
+    /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+ #sidebar-toggle:checked ~ .sidebar {
+      left: 0; /* show sidebar */
+    }
+
+    #sidebar-toggle:checked ~ .toggle-btn {
+      left: 220px; /* move button when sidebar is open */
+    }
+
+    /* Page content */
+    .content {
+      margin: 80px auto;
+      max-width: 800px;
+      text-align: center;
+    }
+  </style>
+  <body style="margin:0; font-family:Arial, sans-serif; background-color:white; color:#333;">
+
+ <!-- Hidden checkbox for toggle -->
+  <input type="checkbox" id="sidebar-toggle">
+
+  <!-- Toggle button -->
+  <label for="sidebar-toggle" class="toggle-btn">☰ Menu</label>
+
+  <!-- Collapsible Sidebar -->
+  <div class="sidebar">
+    <a href="ShoppingCart.html">My Cart</a>
+    <a href="featuredBrands.html">featured brands</a>
+    <a href="ProductCategory.html">Categories</a>
+    <a href="descriptionpage.html">product info</a>
+    <a href="LearnAbout.html">About us </a>
+    <a href="ContactUs.html">Contact Us</a>
+  </div>
+  </style>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta itemprop="name" content="Shop by Category — My Gadget Store" />
+  <meta itemprop="description" content="Browse our categories: Content Creation, Laptops & PC, Camera & Film, and Homeware. Click through to detailed product descriptions." />
+  <style>
+    :root {
+      --bg:#f6f7fb; --card:#fff; --text:#0f172a; --muted:#0357cd; --border:#e5e7eb;
+      --brand:#0ea5e9; --brand-dark:#0369a1; --shadow:0 10px 20px rgba(0,0,0,.05);
+    }
+    *{ box-sizing:border-box; }
+    body{ margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial; background:var(--bg); color:var(--text); line-height:1.45; }
+    header{ position:sticky; top:0; z-index:10; background: #3b67eb;; backdrop-filter: blur(6px); border-bottom:1px solid var(--border); }
+    .wrap{ max-width: 1100px; margin: 0 auto; padding: 16px; }
+    .row{ display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .brand{ font-weight:800; }
+    a.button{ text-decoration:none; background:var(--brand); color:#fff; padding:10px 14px; border-radius:10px; font-weight:700; }
+    a.button:hover{ background:var(--brand-dark); }
+    main.wrap{ padding-top: 18px; padding-bottom: 40px; }
+
+    .category {
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 16px; margin: 18px 0 24px;
+      box-shadow: var(--shadow);
+    }
+    .category .grid { display:grid; gap:16px; grid-template-columns: 1.2fr 1fr; }
+    @media (max-width: 900px){ .category .grid{ grid-template-columns: 1fr; } }
+
+    .hero {
+      width:100%; border-radius: 14px; aspect-ratio: 16/9; object-fit: cover; border:1px solid var(--border);
+    }
+    h2{ margin: 0 0 6px; }
+    .muted{ color: var(--muted); }
+    .products { margin-top: 12px; }
+    .tiles { display:grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+    .tile { background:#fff; border:1px solid var(--border); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
+    .tile img { width:100%; aspect-ratio: 4/3; object-fit: cover; }
+    .tile .body { padding: 10px 12px; display:flex; flex-direction:column; gap: 6px; }
+    .tile .name { font-weight: 700; }
+    .tile .price { color:#0f172a; font-weight: 800; }
+    .tile a.view { margin-top: 6px; text-decoration:none; color: var(--brand-dark); font-weight: 700; }
+    .lead { margin-top:10px; display:flex; gap:10px; flex-wrap: wrap; }
+    .lead a { text-decoration:none; background:#fff; border:1px solid var(--border); padding:6px 10px; border-radius:999px; color:var(--text); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="row">
+      <div class="brand">My Gadget Store — Categories</div>
+      <!-- Quick link to the full description page -->
+      <a class="button" href="descriptionpage.html" aria-label="Open the full product description page">View All Products</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- CATEGORY: Content Creation -->
+  <section class="category" aria-labelledby="cat-content-creation" itemscope itemtype="https://schema.org/ItemList">
+    <div class="grid">
+      <div>
+        <img class="hero" src="streaming.jpg"
+             alt="Content creation desk with camera, ring light, laptop and headphones" />
+      </div>
+      <div>
+        <h2 id="cat-content-creation">Content Creation</h2>
+        <p class="muted">Lighting, audio and editing tools to produce great videos, streams and social content.</p>
+        <div class="lead" aria-label="Quick links to popular items in Content Creation">
+          <a href="Pictures/streaming.jpg">Ring Light</a>
+          <a href="Pictures/polaroid.jpg">Camera</a>
+          <a href="Pictures/laptop.jpg">MacBook Air</a>
+          <a href="Pictures/streaming.jpg">Beats by Dre</a>
+        </div>
+      </div>
+    </div>
+    <div class="products" aria-label="Content Creation products">
+      <div class="tiles">
+        <!-- Ring Light -->
+        <article class="tile" itemscope itemtype="https://schema.org/Product">
+          <a href="./products.html#ring-light" aria-label="View Ring Light details">
+            <img src="apple brand.jpg"
+                 alt="Ring light on tabletop tripod with phone mount">
+          </a>
+          <div class="body">
+            <div class="name" itemprop="name">Ring Light</div>
+            <div class="price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <span itemprop="priceCurrency" content="ZAR">ZAR</span> <span itemprop="price" content="799">R799</span>
+            </div>
+            <a class="view" href="descriptionpage.html">View description →</a>
+          </div>
+        </article>
+        <!-- Camera -->
+        <article class="tile" itemscope itemtype="https://schema.org/Product">
+          <a href="./products.html#camera" aria-label="View Camera details">
+            <img src="https://placehold.co/800x600?text=Camera"
+                 alt="Mirrorless camera with lens attached, angled view">
+          </a>
+          <div class="body">
+            <div class="name" itemprop="name">Camera</div>
+            <div class="price"><span>ZAR</span> R10,499</div>
+            <a class="view" href="/Pictures/photoenduro-playstation-6921618_1920.jpg">View description →</a>
+          </div>
+        </article>
+        <!-- MacBook Air -->
+        <article class="tile" itemscope itemtype="https://schema.org/Product">
+          <a href="./products.html#macbook-air" aria-label="View MacBook Air details">
+            <img src="https://placehold.co/800x600?text=MacBook+Air"
+                 alt="Apple MacBook Air open on a wooden desk">
+          </a>
+          <div class="body">
+            <div class="name" itemprop="name">MacBook Air</div>
+            <div class="price"><span>ZAR</span> R21,999</div>
+            <a class="view" href="descriptionpage.html">View description →</a>
+          </div>
+        </article>
+        <!-- Beats by Dre -->
+        <article class="tile" itemscope itemtype="https://schema.org/Product">
+          <a href="./products.html#beats" aria-label="View Beats by Dre details">
+            <img src="Pictures/apple brand.jpg"
+                 alt="Beats by Dre over‑ear headphones in black">
+          </a>
+          <div class="body">
+            <div class="name" itemprop="name">Beats by Dre</div>
+            <div class="price"><span>ZAR</span> R3,499</div>
+            <a class="view" href="descriptionpage.html">View description →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY: Laptops & PC -->
+  <section class="category" aria-labelledby="cat-laptops" itemscope itemtype="https://schema.org/ItemList">
+    <div class="grid">
+      <div>
+        <img class="hero" src="https://placehold.co/1200x675?text=Laptops+%26+PC"
+             alt="Laptop on minimalist desk with notebook and plant" />
+      </div>
+      <div>
+        <h2 id="cat-laptops">Laptops & PC</h2>
+        <p class="muted">Portable power for work, study and editing. Lightweight designs with big battery life.</p>
+        <div class="lead">
+          <a href="descriptionpage.html">MacBook Air</a>
+          <a href="descriptionpage.html">Galaxy Tab</a>
+        </div>
+      </div>
+    </div>
+    <div class="products">
+      <div class="tiles">
+        <!-- MacBook Air -->
+        <article class="tile">
+          <a href="descriptionpage.html" aria-label="View MacBook Air details">
+            <img src="Pictures/laptop.jpg"
+                 alt="Slim MacBook Air side profile showing thin design">
+          </a>
+          <div class="body">
+            <div class="name">MacBook Air</div>
+            <div class="price">ZAR R21,999</div>
+            <a class="view" href="descriptionpage.html">View description →</a>
+          </div>
+        </article>
+        <!-- Galaxy Tab -->
+        <article class="tile">
+          <a href="./products.html#galaxy-tab" aria-label="View Galaxy Tab details">
+            <img src="Pictures/samsung.jpg"
+                 alt="Samsung Galaxy Tab tablet displaying colorful wallpaper">
+          </a>
+          <div class="body">
+            <div class="name">Galaxy Tab</div>
+            <div class="price">ZAR R6,999</div>
+            <a class="view" href="descriptionpage.html">View description →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY: Camera & Film -->
+  <section class="category" aria-labelledby="cat-camera" itemscope itemtype="https//schema.org/Itemlist">
+    <div class="grid">
+      <div>
+        <img class="hero" src="https://placehold.co/1200x675?text=Camera+%26+Film"
+             alt="Camera and lenses arranged on a table alongside film accessories" />
+      </div>
+      <div>
+        <h2 id="cat-camera">Camera & Film</h2>
+        <p class="muted">Capture crisp photos and 4K video—from phones to mirrorless setups.</p>
+        <div class="lead">
+          <a href="descriptionpage.html">Camera</a>
+          <a href="descriptionpage.html">Galaxy Flip Phone</a>
+          <a href="descriptionpage.html">iPhone X</a>
+        </div>
+      </div>
+    </div>
+    <div class="products">
+      <div class="tiles">
+        <!-- Camera -->
+        <article class="tile">
+          <a href="./products.html#camera" aria-label="View Camera details">
+            <img src="Pictures/polaroid.jpg"
+                 alt="Mirrorless camera body with attached zoom lens">
+          </a>
+          <div class="body">
+            <div class="name">Camera</div>
+            <div class="price">ZAR R10,499</div>
+            <a class="view" href="./products.html#camera">View description →</a>
+          </div>
+        </article>
+        <!-- Galaxy Flip Phone -->
+        <article class="tile">
+          <a href="./products.html#galaxy-flip" aria-label="View Galaxy Flip Phone details">
+            <img src="Pictures/samsung.jpg"
+                 alt="Samsung Galaxy Flip phone partially folded to show hinge and cover screen">
+          </a>
+          <div class="body">
+            <div class="name">Galaxy Flip Phone</div>
+            <div class="price">ZAR R17,999</div>
+
+    

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+  <link rel="stylesheet" href="screensdjusting css">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Menu</title>
+  
+   <style>
+    /* Carousel container */
+    .carousel {
+      overflow: hidden;
+      width: 80%;
+      max-width: 300px;
+      margin: 40px auto;
+      border: 3px solid #3b67eb;
+      border-radius: 8px;
+    }
+
+    /* Carousel track */
+    .carousel-track {
+      display: flex;
+      width: 700%; /* 7 images */
+      animation: slide 25s infinite linear;
+    }
+
+    /* Product images */
+    .carousel-track img {
+      width: 18%; /* 100 / 7 */
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+/* Hover effects */
+    .carousel-track img:hover {
+      transform: scale(1.1);
+      opacity: 0.8;
+      border: 2px solid #3b67eb;
+      border-radius: 6px;
+    }
+
+    /* Animation */
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+  </style>
+
+
+  <style>
+    /* Sidebar base */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: -220px; /* hidden by default */
+      width: 200px;
+      height: 100%;
+      background-color: #3b67eb;
+      padding-top: 60px;
+      transition: left 0.3s ease;
+    }
+
+    /* Sidebar links */
+    .sidebar a {
+      display: block;
+      color: white;
+      padding: 12px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+      /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+
+    /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+
+    /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+ #sidebar-toggle:checked ~ .sidebar {
+      left: 0; /* show sidebar */
+    }
+
+    #sidebar-toggle:checked ~ .toggle-btn {
+      left: 220px; /* move button when sidebar is open */
+    }
+
+    /* Page content */
+    .content {
+      margin: 80px auto;
+      max-width: 800px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body style="margin:0; font-family:Arial, sans-serif; background-color:white; color:#333;">
+
+ <!-- Hidden checkbox for toggle -->
+  <input type="checkbox" id="sidebar-toggle">
+
+  <!-- Toggle button -->
+  <label for="sidebar-toggle" class="toggle-btn">☰ Menu</label>
+
+  <!-- Collapsible Sidebar -->
+  <div class="sidebar">
+    <a href="ShoppingCart.html">My Cart</a>
+    <a href="featuredBrands.html">featured brands</a>
+    <a href="ProductCategory.html">Categories</a>
+    <a href="descriptionpage.html">product info</a>
+    <a href="LearnAbout.html">About us </a>
+    <a href="ContactUs.html">Contact Us</a>
+  </div>
+
+
+  </style>
+
+  <!-- Heading -->
+  <!-- Page Content -->
+  <div class="content">
+  <h1 style="text-align:center; color:#3b67eb; margin:20px 0; font-size:36px; font-weight:bold;">
+    Get Tech
+  </h1></div>
+<!-- Product Carousel -->
+  <div class="carousel">
+    <div class="carousel-track">
+      <img src="Pictures/laptop.jpg" alt="Laptop for students">
+      <img src="Pictures/iphone.jpg" alt="Discounted smartphone for bargain hunters">
+      <img src="Pictures/indraprojects-smartwatch-8300238_1920.jpg" alt="Smartwatch gift for buyers">
+      <img src="Pictures\photoenduro-playstation-6921618_1920.jpg" alt="Gaming console for gamers">
+      <img src="Pictures\pexels-audio-1840073.jpg" alt="Noise-cancelling headset for remote workers">
+      <img src="Pictures\farbsynthese-quadcopter-4930627.jpg" alt="Drone for tech enthusiasts">
+      <img src="Pictures\laptop.jpg" alt="Workstation PC for professionals">
+    </div>
+  </div>
+
+
+ <!-- Navigation Menu -->
+  <nav style="background-color:#3b67eb; padding:15px; text-align:center;">
+    <a href="students.html" style="color:white; text-decoration:none; margin:0 15px; padding:8px 12px; transition:0.3s;">Students</a>
+    <a href="bargains.html" style="color:white; text-decoration:none; margin:0 15px; padding:8px 12px; transition:0.3s;">Bargain Hunters</a>
+    <a href="gifts.html" style="color:white; text-decoration:none; margin:0 15px; padding:8px 12px; transition:0.3s;">Gift Buyers</a>
+    <a href="gamers.html" style="color:white; text-decoration:none; margin:0 15px; padding:8px 12px; transition:0.3s;">Gamers</a>
+    <a href="remote.html" style="color:white; text-decoration:none; margin:0 15px; padding:8px 12px; transition:0.3s;">Remote Workers</a>
+    <a href="enthusiasts.html" style="color:white; text-decoration:none; margin:0 15px; padding:8px 12px; transition:0.3s;">Tech Enthusiasts</a>
+    <a href="creators.html" style="color:white; text-decoration:none; margin:0 15px; padding:8px 12px; transition:0.3s;">Content Creators</a>
+    <a href="professionals.html" style="color:white; text-decoration:none; margin:0 15px; padding:8px 12px; transition:0.3s;">Professionals</a>
+  </nav>
+  
+
+
+<!-- Information Sections -->
+  <section style="padding:30px; text-align:center;">
+    <h2 style="color:#3b67eb;">Welcome to TechStore</h2>
+    <p style="max-width:800px; margin:auto; line-height:1.6;">
+      TechStore is your one-stop destination for cutting-edge technology. Whether you’re a student looking for affordable laptops, 
+      a gamer searching for the latest consoles, or a professional in need of powerful workstations, we’ve got you covered.
+    </p>
+  </section>
+
+ <section style="padding:30px; text-align:center; background-color:#f9f9f9;">
+    <h2 style="color:#3b67eb;">Why Choose Us?</h2>
+    <p style="max-width:800px; margin:auto; line-height:1.6;">
+      We specialize in delivering tech solutions tailored to your lifestyle. Bargain hunters will love our discounts, 
+      gift buyers will find unique gadgets, and content creators can explore tools that boost creativity. 
+      Our mission is to make technology accessible, affordable, and exciting for everyone.
+    </p>
+  </section>
+
+  <!-- Videos -->
+  <div style="display:flex; justify-content:center; gap:20px; margin:40px;">
+    <video width="400" controls style="border:3px solid #3b67eb; border-radius:8px;">
+      <source src="Pictures/Videos/iphonene.mov" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <video width="400" controls style="border:3px solid #3b67eb; border-radius:8px;">
+      <source src="Pictures\Videos\girlswithlaptop.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    nav {
+      background-color:#3b67eb;
+      padding: 10px;
+    }
+    nav ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+    nav ul li {
+      margin-right: 20px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      transition: background-color 0.3s;
+    }
+    nav ul li a:hover {
+      background-color: #3b67eb;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  
+</body>
+  <!-- Footer -->
+  <footer style="background-color:#3b67eb; color:white; text-align:center; padding:20px; margin-top:40px;">
+    <p>&copy; 2026 TechStore | Designed for Students, Gamers, Creators & Professionals</p>
+  </footer>
+</html>

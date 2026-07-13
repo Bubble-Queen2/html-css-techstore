@@ -1,0 +1,707 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <link rel="stylesheet" href="screensdjusting css">
+<head>
+  <style>
+    /* Sidebar base */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: -220px; /* hidden by default */
+      width: 200px;
+      height: 100%;
+      background-color: #3b67eb;
+      padding-top: 60px;
+      transition: left 0.3s ease;
+    }
+
+    /* Sidebar links */
+    .sidebar a {
+      display: block;
+      color: white;
+      padding: 12px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+      /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+
+    /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+
+    /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+ #sidebar-toggle:checked ~ .sidebar {
+      left: 0; /* show sidebar */
+    }
+
+    #sidebar-toggle:checked ~ .toggle-btn {
+      left: 220px; /* move button when sidebar is open */
+    }
+
+    /* Page content */
+    .content {
+      margin: 80px auto;
+      max-width: 800px;
+      text-align: center;
+    }
+  </style>
+  <body style="margin:0; font-family:Arial, sans-serif; background-color:white; color:#333;">
+
+ <!-- Hidden checkbox for toggle -->
+  <input type="checkbox" id="sidebar-toggle">
+
+  <!-- Toggle button -->
+  <label for="sidebar-toggle" class="toggle-btn">☰ Menu</label>
+
+  <!-- Collapsible Sidebar -->
+  <div class="sidebar">
+    <a href="ShoppingCart.html">My Cart</a>
+    <a href="featuredBrands.html">featured brands</a>
+    <a href="ProductCategory.html">Categories</a>
+    <a href="TechStore.html">Home</a>
+    <a href="LearnAbout.html">About us </a>
+    <a href="ContactUs.html">Contact Us</a>
+  </div>
+  </style>
+  
+  <meta charset="utf-8" />
+  <title>TechStore </title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root{
+      --bg:white; --card:#fff; --text:#0f172a; --muted:#64748b; --border:#e5e7eb;
+      --brand:#0ea5e9; --brand-dark:#0369a1; --star:#f59e0b;
+    }
+    *{ box-sizing: border-box; }
+    body{ margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial; background:var(--bg); color:var(--text); line-height:1.45; }
+    header{
+      position:sticky; top:0; z-index:10; background:#3b67eb; backdrop-filter: blur(6px);
+      border-bottom:1px solid var(--border);
+    }
+    .wrap{ max-width: 1100px; margin: 0 auto; padding: 16px; }
+    .row{ display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .brand{ font-weight:800; }
+    a.button{
+      text-decoration:none; background:var(--brand); padding:10px 14px; border-radius:10px; font-weight:700;
+    }
+    a.button:hover{ background:var(--brand-dark); }
+    nav.links{ display:flex; flex-wrap:wrap; gap:10px; margin-top:8px; }
+    nav.links a{ text-decoration:none; background:#fff; border:1px solid var(--border); color:var(--text);
+      padding:6px 10px; border-radius:999px; font-size:14px; }
+
+    main.wrap{ padding-top: 12px; padding-bottom: 40px; }
+    .product{
+      background:var(--card); border:1px solid var(--border); border-radius:16px; padding:16px; margin: 16px 0 22px;
+    }
+    .grid{ display:grid; gap:16px; grid-template-columns: 1.1fr 1fr; }
+    @media (max-width: 900px){ .grid{ grid-template-columns: 1fr; } }
+
+    .gallery .hero{
+      width:100%; aspect-ratio: 4/3; object-fit:cover; border-radius:14px;
+    }
+    .thumbs{ display:grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap:8px; margin-top:8px; }
+    .thumbs img{ width:100%; aspect-ratio: 4/3; object-fit:cover; border-radius:10px; border:1px solid var(--border); }
+
+    h2{ margin: 0 0 6px; }
+    .muted{ color:var(--muted); }
+    .price{ font-weight:800; margin-top:6px; }
+    .bullets{ margin:10px 0; padding-left: 18px; }
+    .bullets li{ margin:6px 0; }
+
+    .specs{ margin-top:10px; border-top:1px dashed var(--border); padding-top:10px; }
+    .specs .line{ display:flex; justify-content:space-between; gap:10px; padding:6px 0; border-bottom:1px dashed var(--border); }
+    .specs .line:last-child{ border-bottom:0; }
+
+    .reviews{ margin-top:14px; }
+    .review{ background:#fafafa; border:1px solid var(--border); border-radius:12px; padding:10px 12px; margin-top:8px; }
+    .stars{ color:var(--star); letter-spacing: 1px; }
+
+    .pill{ display:inline-block; background:#111; color:#fff; padding:2px 8px; border-radius:999px; font-size:12px; }
+    footer{ border-top:1px solid var(--border); margin-top:24px; background:#fff; }
+    footer .wrap{ display:flex; align-items:center; justify-content:space-between; padding:14px 16px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="row">
+      <div class="brand">TechStore<span class="pill">Catalog</span></div>
+      <!-- Link to your checkout page -->
+      <a class="button" href="CheckOut.html" aria-label="Go to checkout page">Go to Checkout →</a>
+    </div>
+
+    <!-- Quick jump links to each product -->
+    <nav class="links" aria-label="Product shortcuts">
+      <a href="#iphone-x">iPhone X</a>
+      <a href="#galaxy-a5">Samsung Galaxy A5</a>
+      <a href="#galaxy-flip">Galaxy Flip Phone</a>
+      <a href="#macbook-air">MacBook Air</a>
+      <a href="#beats">Beats by Dre</a>
+      <a href="#smartwatch">Smartwatch</a>
+      <a href="#galaxy-tab">Galaxy Tab</a>
+      <a href="#smeg-fridge">Smeg Smart Fridge</a>
+      <a href="#ring-light">Ring Light</a>
+      <a href="#camera">Camera</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- 1. iPhone X -->
+  <section id="iphone-x" class="product" itemscope itemtype="https://schema.org/Product" aria-labelledby="iphone-x-title">
+    <div class="grid">
+      <div class="gallery">
+        <img class="hero" src="iphone.jpg" alt="Front view of iPhone X showing edge-to-edge display" itemprop="image">
+        <div class="thumbs">
+          <img src="iphone.jpg" alt="iPhone X side profile with stainless bezel">
+          <img src="apple brand.jpg" alt="iPhone X dual rear camera close-up">
+          <img src="https://placehold.co/320x240?text=iPhone+X+Display" alt="iPhone X OLED display with vivid colors">
+        </div>
+      </div>
+      <div>
+        <h2 id="iphone-x-title" itemprop="name">iPhone X</h2>
+        <div class="price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+          <span itemprop="priceCurrency" content="ZAR">ZAR</span>
+          <span itemprop="price" content="8999">R8,999.00</span>
+        </div>
+        <p class="muted" itemprop="description">Edge-to-edge OLED, Face ID, and reliable performance in a timeless design.</p>
+        <ul class="bullets">
+          <li>5.8” Super Retina OLED</li>
+          <li>A11 Bionic chip</li>
+          <li>Dual 12 MP cameras</li>
+          <li>Wireless charging</li>
+        </ul>
+        <div class="specs">
+          <div class="line"><span class="muted">Storage</span><span>64 / 256 GB</span></div>
+          <div class="line"><span class="muted">Colours</span><span>Space Grey, Silver</span></div>
+          <div class="line"><span class="muted">Connectivity</span><span>4G LTE, Bluetooth 5.0</span></div>
+        </div>
+        <div class="reviews" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+          <strong>Reviews</strong>
+          <meta itemprop="ratingValue" content="4.6"/>
+          <meta itemprop="reviewCount" content="128"/>
+          <div class="review">
+            <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+            <div><strong>“Still smooth in 2026.”</strong> — <span class="muted">Thabo</span></div>
+          </div>
+          <div class="review">
+            <div class="stars" aria-label="Rated 4 out of 5">★★★★☆</div>
+            <div><strong>“Great camera and display.”</strong> — <span class="muted">Leigh</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Samsung Galaxy A5 -->
+  <section id="galaxy-a5" class="product" itemscope itemtype="https://schema.org/Product" aria-labelledby="galaxy-a5-title">
+    <div class="grid">
+      <div class="gallery">
+        <img class="hero" src="samsung.jpg" alt="Samsung Galaxy A5 front view with AMOLED screen" itemprop="image">
+        <div class="thumbs">
+          <img src="Pictures/samsung.jpg" alt="Samsung Galaxy A5 glass back and camera layout">
+          <img src="Pictures/chip.jpg" alt="Close-up of Galaxy A5 rear camera">
+          <img src="https://placehold.co/320x240?text=A5+Screen" alt="Galaxy A5 display showing vivid colors">
+        </div>
+      </div>
+      <div>
+        <h2 id="galaxy-a5-title" itemprop="name">Samsung Galaxy A5</h2>
+        <div class="price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+          <span itemprop="priceCurrency" content="ZAR">ZAR</span>
+          <span itemprop="price" content="3999">R3,999.00</span>
+        </div>
+        <p class="muted" itemprop="description">Slim build, bright AMOLED, strong battery—great value for everyday use.</p>
+        <ul class="bullets">
+          <li>5.2” Super AMOLED</li>
+          <li>Reliable mid‑range performance</li>
+          <li>Fast charging</li>
+          <li>Water-resistant design*</li>
+        </ul>
+        <div class="specs">
+          <div class="line"><span class="muted">Storage</span><span>32 / 64 GB + microSD</span></div>
+          <div class="line"><span class="muted">Camera</span><span>16 MP rear</span></div>
+          <div class="line"><span class="muted">Battery</span><span>3000 mAh</span></div>
+        </div>
+        <div class="reviews" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+          <strong>Reviews</strong>
+          <meta itemprop="ratingValue" content="4.3"/>
+          <meta itemprop="reviewCount" content="86"/>
+          <div class="review">
+            <div class="stars" aria-label="Rated 4 out of 5">★★★★☆</div>
+            <div><strong>“Excellent for the price.”</strong> — <span class="muted">Naledi</span></div>
+          </div>
+          <div class="review">
+            <div class="stars" aria-label="Rated 4 out of 5">★★★★☆</div>
+            <div><strong>“AMOLED screen is a win.”</strong> — <span class="muted">Marco</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Galaxy Flip Phone -->
+  <section id="galaxy-flip" class="product" itemscope itemtype="https://schema.org/Product" aria-labelledby="galaxy-flip-title">
+    <div class="grid">
+      <div class="gallery">
+        <img class="hero" src="samsung.jpg" alt="Galaxy Flip Phone unfolded showing inner display" itemprop="image">
+        <div class="thumbs">
+          <img src="chip.jpg" alt="Close-up of Galaxy Flip hinge mechanism">
+         
+          <img src="Pictures/apple brand.jpg" alt="Cover screen of Galaxy Flip showing notifications">
+        </div>
+      </div>
+      <div>
+        <h2 id="galaxy-flip-title" itemprop="name">Galaxy Flip Phone</h2>
+        <div class="price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+          <span itemprop="priceCurrency" content="ZAR">ZAR</span>
+          <span itemprop="price" content="17999">R17,999.00</span>
+        </div>
+        <p class="muted" itemprop="description">Compact when folded, full‑size when open—flagship power and style.</p>
+        <ul class="bullets">
+          <li>Dynamic AMOLED 2X foldable display</li>
+          <li>Premium aluminum and glass build</li>
+          <li>Hands‑free selfies and video calls</li>
+          <li>Fast & wireless charging</li>
+        </ul>
+        <div class="specs">
+          <div class="line"><span class="muted">Display</span><span>~6.7” inner + cover display</span></div>
+          <div class="line"><span class="muted">Camera</span><span>Dual rear + punch‑hole front</span></div>
+          <div class="line"><span class="muted">Chipset</span><span>Flagship‑class SoC</span></div>
+        </div>
+        <div class="reviews" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+          <strong>Reviews</strong>
+          <meta itemprop="ratingValue" content="4.5"/>
+          <meta itemprop="reviewCount" content="112"/>
+          <div class="review">
+            <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+            <div><strong>“The fold is super handy.”</strong> — <span class="muted">Rae</span></div>
+          </div>
+          <div class="review">
+            <div class="stars" aria-label="Rated 4 out of 5">★★★★☆</div>
+            <div><strong>“Battery good for a foldable.”</strong> — <span class="muted">Sipho</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. MacBook Air -->
+  <section id="macbook-air" class="product" itemscope itemtype="https://schema.org/Product" aria-labelledby="macbook-air-title">
+    <div class="grid">
+      <div class="gallery">
+        <img class="hero" src="laptop.jpg" alt="MacBook Air open on a desk showing Retina display" itemprop="image">
+        <div class="thumbs">
+          <img src="apple brand.jpg" alt="MacBook Air thin side profile with ports">
+          <img src="laptop.jpg" alt="MacBook Air backlit Magic Keyboard close-up">
+          <img src="https://placehold.co/320x240?text=Air+Screen" alt="MacBook Air Retina display with vibrant wallpaper">
+        </div>
+      </div>
+      <div>
+        <h2 id="macbook-air-title" itemprop="name">MacBook Air</h2>
+        <div class="price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+          <span itemprop="priceCurrency" content="ZAR">ZAR</span>
+          <span itemprop="price" content="21999">R21,999.00</span>
+        </div>
+        <p class="muted" itemprop="description">Ultra‑light, quiet, and fast—perfect for study, work, and creativity.</p>
+        <ul class="bullets">
+          <li>Retina display with True Tone</li>
+          <li>All‑day battery life</li>
+          <li>Fanless, silent design (newer models)</li>
+          <li>Backlit Magic Keyboard</li>
+        </ul>
+        <div class="specs">
+          <div class="line"><span class="muted">Chip</span><span>Apple Silicon (varies by model)</span></div>
+          <div class="line"><span class="muted">RAM</span><span>8–24 GB unified</span></div>
+          <div class="line"><span class="muted">Storage</span><span>256 GB – 2 TB SSD</span></div>
+        </div>
+        <div class="reviews" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+          <strong>Reviews</strong>
+          <meta itemprop="ratingValue" content="4.8"/>
+          <meta itemprop="reviewCount" content="203"/>
+          <div class="review">
+            <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+            <div><strong>“Battery life is incredible.”</strong> — <span class="muted">Asha</span></div>
+          </div>
+          <div class="review">
+            <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+            <div><strong>“Perfect for travel.”</strong> — <span class="muted">Craig</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Beats by Dre -->
+  <section id="beats" class="product" itemscope itemtype="https://schema.org/Product" aria-labelledby="beats-title">
+    <div class="grid">
+      <div class="gallery">
+        <img class="hero" src="https://placehold.co/800x600?text=Beats+by+Dre" alt="Beats by Dre wireless headphones with cushioned earcups" itemprop="image">
+        <div class="thumbs">
+          <img src="https://placehold.co/320x240?text=Beats+Side" alt="Beats headphones side profile showing hinge">
+          <img src="https://placehold.co/320x240?text=Beats+Cushions" alt="Close-up of Beats ear cushions">
+          <img src="https://placehold.co/320x240?text=Beats+Fold" alt="Beats folded for compact storage">
+        </div>
+      </div>
+      <div>
+        <h2 id="beats-title" itemprop="name">Beats by Dre</h2>
+        <div class="price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+          <span itemprop="priceCurrency" content="ZAR">ZAR</span>
+          <span itemprop="price" content="3499">R3,499.00</span>
+        </div>
+        <p class="muted" itemprop="description">Punchy bass and wireless convenience with iconic style.</p>
+        <ul class="bullets">
+          <li>Bluetooth wireless</li>
+          <li>Active Noise Cancelling (select models)</li>
+          <li>Fast Fuel quick charge</li>
+          <li>Integrated mic & controls</li>
+        </ul>
+        <div class="specs">
+          <div class="line"><span class="muted">Battery</span><span>Up to ~22 hours (ANC off)</span></div>
+          <div class="line"><span class="muted">Charging</span><span>Fast Fuel (5 min = ~3 hrs)</span></div>
+          <div class="line"><span class="muted">Connectivity</span><span>Bluetooth, 3.5mm (some models)</span></div>
+        </div>
+        <div class="reviews" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+          <strong>Reviews</strong>
+          <meta itemprop="ratingValue" content="4.4"/>
+          <meta itemprop="reviewCount" content="97"/>
+          <div class="review">
+            <div class="stars" aria-label="Rated 4 out of 5">★★★★☆</div>
+            <div><strong>“Great gym headphones.”</strong> — <span class="muted">Bianca</span></div>
+          </div>
+          <div class="review">
+            <div class="stars" aria-label="Rated 4 out of 5">★★★★☆</div>
+            <div><strong>“Bass lovers will be happy.”</strong> — <span class="muted">Neo</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Smartwatch -->
+  <section id="smartwatch" class="product" itemscope itemtype="https://schema.org/Product" aria-labelledby="smartwatch-title">
+    <div class="grid">
+      <div class="gallery">
+        <img class="hero" src="https://placehold.co/800x600?text=Smartwatch" alt="Smartwatch with round display and silicone band" itemprop="image">
+        <div class="thumbs">
+          <img src="https://placehold.co/320x240?text=Watch+Faces" alt="Smartwatch showing multiple watch faces">
+          <img src="https://placehold.co/320x240?text=Watch+Band" alt="Smartwatch band clasp and finish close-up">
+          <img src="https://placehold.co/320x240?text=Workout" alt="Smartwatch workout screen with heart rate">
+        </div>
+      </div>
+      <div>
+        <h2 id="smartwatch-title" itemprop="name">Smartwatch</h2>
+        <div class="price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+          <span itemprop="priceCurrency" content="ZAR">ZAR</span>
+          <span itemprop="price" content="2499">R2,499.00</span>
+        </div>
+        <p class="muted" itemprop="description">Health tracking, notifications, and workouts at a glance.</p>
+        <ul class="bullets">
+          <li>Heart rate & SpO₂ tracking</li>
+          <li>GPS & workout modes</li>
+          <li>Water resistant</li>
+          <li>Multi‑day battery (model dependent)</li>
+        </ul>
+        <div class="specs">
+          <div class="line"><span class="muted">Display</span><span>AMOLED, always‑on</span></div>
+          <div class="line"><span class="muted">Sensors</span><span>HR, SpO₂, Accelerometer</span></div>
+          <div class="line"><span class="muted">Bands</span><span>Interchangeable</span></div>
+        </div>
+        <div class="reviews" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+          <strong>Reviews</strong>
+          <meta itemprop="ratingValue" content="4.2"/>
+          <meta itemprop="reviewCount" content="74"/>
+          <div class="review">
+            <div class="stars" aria-label="Rated 4 out of 5">★★★★☆</div>
+            <div><strong>“Accurate tracking.”</strong> — <span class="muted">Keenan</span></div>
+          </div>
+          <div class="review">
+            <div class="stars" aria-label="Rated 4 out of 5">★★★★☆</div>
+            <div><strong>“Battery lasts the weekend.”</strong> — <span class="muted">Zoe</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Galaxy Tab -->
+  <section id="galaxy-tab" class="product" itemscope itemtype="https://schema.org/Product" aria-labelledby="galaxy-tab-title">
+    <div class="grid">
+      <div class="gallery">
+        <img class="hero" src="Pictures/apple brand.jpg" alt="Galaxy Tab tablet with large display and thin bezels" itemprop="image">
+        <div class="thumbs">
+          <img src="Pictures/iphone.jpg" alt="Galaxy Tab stylus resting on tablet edge">
+          <img src="https://placehold.co/320x240?text=Tab+Screen" alt="Galaxy Tab screen with split apps">
+        </div>
+      </div>
+      <div>
+        <h2 id="galaxy-tab-title" itemprop="name">Galaxy Tab</h2>
+        <div class="price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+          <span itemprop="priceCurrency" content="ZAR">ZAR</span>
+          <span itemprop="price" content="6999">R6,999.00</span>
+        </div>
+        <p class="muted" itemprop="description">Big, bright screen for movies, notes, and work on the go.</p>
+        <ul class="bullets">
+          <li>High‑resolution display</li>
+          <li>Optional stylus support</li>
+          <li>Split‑screen multitasking</li>
+          <li>Long battery life</li>
+        </ul>
+        <div class="specs">
+          <div class="line"><span class="muted">Sizes</span><span>~10–12.4”</span></div>
+          <div class="line"><span class="muted">Storage</span><span>64–256 GB + microSD</span></div>
+          <div class="line"><span class="muted">Audio</span><span>Quad speakers</span></div>
+        </div>
+        <div class="reviews" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+          <strong>Reviews</strong>
+          <meta itemprop="ratingValue" content="4.6"/>
+          <meta itemprop="reviewCount" content="129"/>
+          <div class="review">
+            <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+            <div><strong>“Perfect for streaming.”</strong> — <span class="muted">Nomsa</span></div>
+          </div>
+          <div class="review">
+            <div class="stars" aria-label="Rated 4 out of 5">★★★★☆</div>
+            <div><strong>“Great note‑taking.”</strong> — <span class="muted">Hannah</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Smeg Smart Fridge -->
+  <section id="smeg-fridge" class="product" itemscope itemtype="https://schema.org/Product" aria-labelledby="smeg-fridge-title">
+    <div class="grid">
+      <div class="gallery">
+        <img class="hero" src="smeg.jpg" alt="Smeg smart fridge with retro design in a modern kitchen" itemprop="image">
+        <div class="thumbs">
+          <img src="Pictures/smeg.jpg" alt="Smeg fridge interior shelves and compartments">
+          <img src="Pictures/smeg.jpg" alt="Smeg fridge door with storage bins">
+          <img src="https://placehold.co/320x240?text=Control+Panel" alt="Smeg fridge smart control panel display">
+        </div>
+      </div>
+      <div>
+        <h2 id="smeg-fridge-title" itemprop="name">Smeg Smart Fridge</h2>
+        <div class="price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+          <span itemprop="priceCurrency" content="ZAR">ZAR</span>
+          <span itemprop="price" content="28999">R28,999.00</span>
+        </div>
+        <p class="muted" itemprop="description">Retro design meets connected convenience for smart kitchens.</p>
+        <ul class="bullets">
+          <li>Smart temperature zones</li>
+          <li>Energy‑efficient</li>
+          <li>App monitoring & alerts</li>
+          <li>Iconic Smeg aesthetic</li>
+        </ul>
+        <div class="specs">
+          <div class="line"><span class="muted">Capacity</span><span>~300–400 L</span></div>
+          <div class="line"><span class="muted">Energy</span><span>High efficiency rating</span></div>
+          <div class="line"><span class="muted">Finish</span><span>Multiple colours</span></div>
+        </div>
+        <div class="reviews" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+          <strong>Reviews</strong>
+          <meta itemprop="ratingValue" content="4.7"/>
+          <meta itemprop="reviewCount" content="61"/>
+          <div class="review">
+            <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+            <div><strong>“Looks amazing in our flat.”</strong> — <span class="muted">Ilze</span></div>
+          </div>
+          <div class="review">
+            <div class="stars" aria-label="Rated 4 out of 5">★★★★☆</div>
+            <div><strong>“Quiet and efficient.”</strong> — <span class="muted">Grant</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Ring Light -->
+  <section id="ring-light" class="product" itemscope itemtype="https://schema.org/Product" aria-labelledby="ring-light-title">
+    <div class="grid">
+      <div class="gallery">
+        <img class="hero" src="Pictures/streaming.jpg" alt="Ring light on tripod illuminating a desk setup" itemprop="image">
+        <div class="thumbs">
+          <img src="https://placehold.co/320x240?text=Tripod" alt="Ring light sturdy tripod stand">
+          <img src="https://placehold.co/320x240?text=Phone+Mount" alt="Ring light universal phone holder">
+        </div>
+      </div>
+      <div>
+        <h2 id="ring-light-title" itemprop="name">Ring Light</h2>
+        <div class="price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+          <span itemprop="priceCurrency" content="ZAR">ZAR</span>
+          <span itemprop="price" content="799">R799.00</span>
+        </div>
+        <p class="muted" itemprop="description">Even, flattering light for videos, makeup, and product shots.</p>
+        <ul class="bullets">
+          <li>Adjustable colour temperature</li>
+          <li>Dimmable brightness</li>
+          <li>Tripod & phone mount</li>
+          <li>USB powered</li>
+        </ul>
+        <div class="specs">
+          <div class="line"><span class="muted">Diameter</span><span>~10–18 inches</span></div>
+          <div class="line"><span class="muted">Modes</span><span>Warm / Neutral / Cool</span></div>
+          <div class="line"><span class="muted">Mount</span><span>Universal phone holder</span></div>
+        </div>
+        <div class="reviews" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+          <strong>Reviews</strong>
+          <meta itemprop="ratingValue" content="4.4"/>
+          <meta itemprop="reviewCount" content="58"/>
+          <div class="review">
+            <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+            <div><strong>“My Zooms look pro now.”</strong> — <span class="muted">Megan</span></div>
+          </div>
+          <div class="review">
+            <div class="stars" aria-label="Rated 4 out of 5">★★★★☆</div>
+            <div><strong>“Solid for the price.”</strong> — <span class="muted">Isaac</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Camera -->
+  <section id="camera" class="product" itemscope itemtype="https://schema.org/Product" aria-labelledby="camera-title">
+    <div class="grid">
+      <div class="gallery">
+        <img class="hero" src="Pictures/polaroid.jpg" alt="Mirrorless camera with attached lens on tabletop" itemprop="image">
+        <div class="thumbs">
+          <img src="Pictures/polaroid.jpg" alt="Interchangeable lens close-up on camera body">
+          <img src="https://placehold.co/320x240?text=Top+Dials" alt="Camera top dials and hot shoe mount">
+        
+        </div>
+      </div>
+      <div>
+        <h2 id="camera-title" itemprop="name">Camera</h2>
+        <div class="price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+          <span itemprop="priceCurrency" content="ZAR">ZAR</span>
+          <span itemprop="price" content="10499">R10,499.00</span>
+        </div>
+        <p class="muted" itemprop="description">Crisp photos and 4K video with fast autofocus for creators and travelers.</p>
+        <ul class="bullets">
+          <li>~24 MP sensor</li>
+          <li>4K video recording</li>
+          <li>Fast AF with face/eye tracking</li>
+          <li>Hot shoe & mic input</li>
+        </ul>
+        <div class="specs">
+          <div class="line"><span class="muted">Mount</span><span>Interchangeable lenses</span></div>
+          <div class="line"><span class="muted">Stabilisation</span><span>IBIS (model dependent)</span></div>
+          <div class="line"><span class="muted">Media</span><span>SD/SDHC/SDXC</span></div>
+        </div>
+        <div class="reviews" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+          <strong>Reviews</strong>
+          <meta itemprop="ratingValue" content="4.5"/>
+          <meta itemprop="reviewCount" content="91"/>
+          <div class="review">
+            <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+            <div><strong>“Autofocus is magic.”</strong> — <span class="muted">Yusuf</span></div>
+          </div>
+          <div class="review">
+            <div class="stars" aria-label="Rated 4 out of 5">★★★★☆</div>
+            <div><strong>“Great value mirrorless.”</strong> — <span class="muted">Nina</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="muted">© My Gadget Store — Demo catalog page. Prices are sample values in ZAR. Images are placeholders.</div>
+    <a href="#top" aria-label="Back to top">Back to top ↑</a>
+  </div>
+</footer>
+
+</body>
+</html>

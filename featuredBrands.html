@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <link rel="stylesheet" href="styleSheet.css">
+<head>
+  <meta charset="utf-8" />
+  <title>Featured — TechStore</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Inline CSS only -->
+  <style>
+    :root{
+      --bg:#f6f7fb; --card:#fff; --text:#0f172a; --muted:#64748b; --border:#e5e7eb;
+      --brand:#0ea5e9; --brand-dark:#0369a1; --accent:#111827;
+    }
+    *{ box-sizing:border-box; }
+    body{ margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+      background:var(--bg); color:var(--text); line-height:1.5; }
+    header{ position:sticky; top:0; z-index:10; background:#0369a1; border-bottom:1px solid var(--border); }
+    .wrap{ max-width:1100px; margin:0 auto; padding:16px; }
+    .row{ display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .brand{ font-weight:800; }
+    nav a{ text-decoration:none; color:var(--brand-dark); padding:6px 10px; border:1px solid var(--border);
+      border-radius:999px; background:#0369a1; margin-right:8px; font-size:14px; }
+
+    main.wrap{ padding-top:16px; padding-bottom:40px; }
+    h1{ margin: 0 0 6px; }
+    .muted{ color:var(--muted); }
+
+    .section{
+      background:var(--card); border:1px solid var(--border); border-radius:16px; padding:16px; margin:16px 0 22px;
+    }
+    .section h2{ margin:0 0 8px; color:var(--brand-dark); }
+    .grid{ display:grid; gap:12px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+
+    .tile{
+      border:1px solid var(--border); border-radius:14px; background:white; padding:14px;
+      display:flex; flex-direction:column; gap:6px;
+    }
+    .name{ font-weight:800; }
+    .price{ font-weight:800; color:var(--accent); }
+    .pill{ display:inline-block; padding:2px 8px; border-radius:999px; background:#0e90e0; color:white; font-size:12px; font-weight:700; }
+    .meta{ font-size:13px; color:var(--muted); }
+    .links{ margin-top:6px; }
+    .links a{ text-decoration:none; font-weight:700; color:var(--brand-dark); }
+    .hr{ height:1px; background:var(--border); margin:10px 0; border:0; }
+    footer{ border-top:1px solid var(--border); background:white; }
+    footer .wrap{ display:flex; align-items:center; justify-content:space-between; padding:14px 16px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="row">
+      <div class="brand">Techstore — Featured</div>
+      <nav aria-label="Primary">
+        <a href="TechStore.html">Home</a>
+        <a href="ProductCategory.html">Categories</a>
+        <a href="descriptionpage.html">Products</a>
+        <a href="CheckOut.html">Checkout</a>
+        <a href="ContactUs.html">Contact</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Featured Picks</h1>
+  <p class="muted">A quick summary of our top recommendations—curated for creators, learners, and pros. Click through to the full descriptions to learn more and add to cart.</p>
+
+  <!-- CONTENT CREATION -->
+  <section class="section" aria-labelledby="content-creation">
+    <h2 id="content-creation">Content Creation</h2>
+    <div class="grid" role="list">
+      <article class="tile" role="listitem">
+        <span class="pill">Lighting</span>
+        <div class="name">Ring Light</div>
+        <div class="meta">Even, flattering light with adjustable colour temperature.</div>
+        <div class="price">R799</div>
+        <div class="links"><a href="./products.html#ring-light" aria-label="View Ring Light details">View description →</a></div>
+      </article>
+
+      <article class="tile" role="listitem">
+        <span class="pill">Audio/Editing</span>
+        <div class="name">Beats by Dre</div>
+        <div class="meta">Wireless convenience with punchy sound for editing and monitoring.</div>
+        <div class="price">R3,499</div>
+        <div class="links"><a href="./products.html#beats" aria-label="View Beats by Dre details">View description →</a></div>
+      </article>
+
+      <article class="tile" role="listitem">
+        <span class="pill">Camera</span>
+        <div class="name">Camera</div>
+        <div class="meta">Crisp photos & 4K video with fast autofocus—great for content.</div>
+        <div class="price">R10,499</div>
+        <div class="links"><a href="./products.html#camera" aria-label="View Camera details">View description →</a></div>
+      </article>
+
+      <article class="tile" role="listitem">
+        <span class="pill">Mobile</span>
+        <div class="name">Galaxy Flip Phone</div>
+        <div class="meta">Compact foldable with hands‑free angles for self‑shooting.</div>
+        <div class="price">R17,999</div>

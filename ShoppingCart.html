@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <link rel="stylesheet" href="screensdjusting css">
+<head>
+  <meta charset="UTF-8" />
+  <title>Shopping cart</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    /* Sidebar base */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: -220px; /* hidden by default */
+      width: 200px;
+      height: 100%;
+      background-color: #3b67eb;
+      padding-top: 60px;
+      transition: left 0.3s ease;
+    }
+
+    /* Sidebar links */
+    .sidebar a {
+      display: block;
+      color: white;
+      padding: 12px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+      /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+
+    /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+    .sidebar a:hover {
+      background-color: white;
+      color: #3b67eb;
+      transform: translateX(8px);
+      border-radius: 4px;
+    }
+
+    /* Toggle button */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #3b67eb;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .toggle-btn:hover {
+      background-color: white;
+      color: #3b67eb;
+    }
+
+    /* Checkbox hack */
+    #sidebar-toggle {
+      display: none;
+    }
+
+ #sidebar-toggle:checked ~ .sidebar {
+      left: 0; /* show sidebar */
+    }
+
+    #sidebar-toggle:checked ~ .toggle-btn {
+      left: 220px; /* move button when sidebar is open */
+    }
+
+    /* Page content */
+    .content {
+      margin: 80px auto;
+      max-width: 800px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body style="margin:0; font-family:Arial, sans-serif; background-color:white; color:#333;">
+
+ <!-- Hidden checkbox for toggle -->
+  <input type="checkbox" id="sidebar-toggle">
+
+  <!-- Toggle button -->
+  <label for="sidebar-toggle" class="toggle-btn">☰ Menu</label>
+
+  <!-- Collapsible Sidebar -->
+  <div class="sidebar">
+    <a href="ShoppingCart.html">My Cart</a>
+    <a href="featuredBrands.html">featured brands</a>
+    <a href="ProductCategory.html">Categories</a>
+    <a href="descriptionpage.html">product info</a>
+    <a href="LearnAbout.html">About us </a>
+    <a href="ContactUs.html">Contact Us</a>
+  </div>
+  </style>
+
+  <style>
+    :root { --bg:#f6f6f6; --card:#fff; --text:#0f172a; --muted:#64748b; --border:#e5e7eb; --brand:#0e66e9; --brand-dark:#0369a1; }
+    *{ box-sizing: border-box; }
+    body{ margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; background: var(--bg); color: var(--text); }
+    header{ background:#3b67eb; border-bottom:1px solid var(--border); position:sticky; top:0; z-index:10; }
+    header .wrap{ max-width:1100px; margin:0 auto; padding:16px; display:flex; align-items:center; justify-content:space-between; }
+    .brand{ font-weight:800; }
+    .wrap{ max-width:1100px; margin:0 auto; padding:16px; }
+    .grid{ display:grid; gap:16px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+    .card{ background:var(--card); border:1px solid var(--border); border-radius:16px; overflow:hidden; display:flex; flex-direction:column; }
+    .card img{ width:100%; aspect-ratio: 4/3; object-fit:cover; }
+    .card .body{ padding:12px; display:flex; flex-direction:column; gap:6px; }
+    .price{ font-weight:800; }
+    .muted{ color:var(--muted); font-size: 14px; }
+    .btn{ appearance:none; border:0; border-radius:10px; padding:10px 12px; font-weight:700; cursor:pointer; }
+    .btn-primary{ background: var(--brand); color:#fff; }
+    .btn-primary:hover{ background: var(--brand-dark); }
+    .row{ display:flex; align-items:center; justify-content:space-between; gap:8px; }
+    .cart-bar{ position:sticky; bottom:0; background:#3b67eb; border-top:1px solid var(--border); }
+    .cart-bar .wrap{ display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .pill{ background:#111; color:#fff; border-radius:999px; padding:2px 8px; font-size:12px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">GetTEch</div>
+    <div class="muted">Hurry while stocks last</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Products</h2>
+
+  <div id="products" class="grid">
+  </div>
+</main>
+
+<!-- Sticky cart summary bar -->
+<div class="cart-bar">
+  <div class="wrap">
+    <div class="row" style="gap:10px">
+      <strong>Cart:</strong>
+      <span id="cart-count" class="pill">0 items</span>
+      <span class="muted">|</span>
+      <span>Total: <strong id="cart-total">R0.00</strong></span>
+    </div>
+    <div class="row" style="gap:10px">
+      <button class="btn" onclick="clearCart()">Clear</button>
+      <a class="btn btn-primary" href="./checkout.html" id="checkout-link" aria-disabled="true">Go to Checkout →</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  // --------------------------
+  // Product Catalog (sample) here i am adding the pictufes to the product shopping cart 
+  // --------------------------
+  const PRODUCT_CATALOG = [
+    { id: "iphone-x",       name: "iPhone X",            price: 8999,  image: "Pictures/iphone.jpg" },
+    { id: "galaxy-a5",      name: "Samsung Galaxy A5",   price: 3999,  image: "Pictures/samsung.jpg" },
+    { id: "galaxy-flip",    name: "Galaxy Flip Phone",   price: 17999, image: "Pictures/samsung.jpg" },
+    { id: "macbook-air",    name: "MacBook Air",         price: 21999, image: "Pictures/apple brand.jpg" },
+    { id: "beats-by-dre",   name: "Beats by Dre",        price: 3499,  image: "Pictures/streaming.jpg" },
+    { id: "smartwatch",     name: "Smartwatch",          price: 2499,  image: "Pictures/apple brand.jpg" },
+    { id: "galaxy-tab",     name: "Galaxy Tab",          price: 6999,  image: "Pictures/chip.jpg" },
+    { id: "smeg-fridge",    name: "Smeg Smart Fridge",   price: 28999, image: "Pictures/smeg.jpg" },
+    { id: "ringlight",      name: "Ring Light",          price: 799,   image: "Pictures/streaming.jpg" },
+    { id: "camera",         name: "Camera",              price: 10499, image: "Pictures/polaroid.jpg" },
+  ];
+
+  // --------------------------
+  // Cart Utilities
+  // --------------------------
+  function getCart() {
+    try { return JSON.parse(localStorage.getItem("cart") || "[]"); }
+    catch { return []; }
+  }
+  function setCart(cart) {
+    localStorage.setItem("cart", JSON.stringify(cart));
+    updateCartBar();
+  }
+  function addToCart(product, qty = 1) {
+    const cart = getCart();
+    const existing = cart.find(i => i.id === product.id);
+    if (existing) {
+      existing.qty += qty;
+    } else {
+      cart.push({ id: product.id, name: product.name, price: product.price, image: product.image, qty });
+    }
+    setCart(cart);
+  }
+  function clearCart() {
+    setCart([]);
+  }
+  function cartTotals(cart = getCart()) {
+    const count = cart.reduce((n, i) => n + i.qty, 0);
+    const sum = cart.reduce((n, i) => n + i.price * i.qty, 0);
+    return { count, sum };
+  }
+  function formatZAR(n) {
+    return new Intl.NumberFormat("en-ZA", { style: "currency", currency: "ZAR" }).format(n);
+  }
+  function updateCartBar() {
+    const { count, sum } = cartTotals();
+    document.getElementById("cart-count").textContent = `${count} ${count === 1 ? "item" : "items"}`;
+    document.getElementById("cart-total").textContent = formatZAR(sum);
+
+    const checkoutLink = document.getElementById("checkout-link");
+    if (count === 0) {
+      checkoutLink.setAttribute("aria-disabled", "true");
+      checkoutLink.style.opacity = 0.6;
+      checkoutLink.style.pointerEvents = "none";
+    } else {
+      checkoutLink.removeAttribute("aria-disabled");
+      checkoutLink.style.opacity = 1;
+      checkoutLink.style.pointerEvents = "auto";
+    }
+  }
+
+  // --------------------------
+  // Render product cards
+  // --------------------------
+  function renderProducts() {
+    const grid = document.getElementById("products");
+    grid.innerHTML = PRODUCT_CATALOG.map(p => `
+      <article class="card">
+        <img src="${p.image}" alt="${p.name}" />
+        <div class="body">
+          <div class="row">
+            <strong>${p.name}</strong>
+            <span class="price">${formatZAR(p.price)}</span>
+          </div>
+          <div class="row">
+            <button class="btn btn-primary" onclick='addToCart(${JSON.stringify(p)})'>Add to Cart</button>
+          </div>
+        </div>
+      </article>
+    `).join("");
+  }
+
+  // --------------------------
+  // calling the created functions 
+  // --------------------------
+  renderProducts();
+  updateCartBar();
+</script>
+
+</body>
+</html>
